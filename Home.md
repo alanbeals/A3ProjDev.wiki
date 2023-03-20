@@ -1,4 +1,6 @@
-Welcome
+Welcome to A3 Project Development 
+This project is a nice way for you to store car info and find the stored info and then find the info about it from a separate car website
+
 Welcome to your wiki! This is the default page we've installed for your convenience. You can go ahead and edit it.
 
 Wiki features
